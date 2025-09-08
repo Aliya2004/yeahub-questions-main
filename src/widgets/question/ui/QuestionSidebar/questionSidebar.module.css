@@ -1,0 +1,86 @@
+.right {
+  flex: 1;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.right {
+  flex: 1;
+  top: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.label {
+  font-weight: 500;
+  margin: 15px 0 8px;
+  color: #555;
+}
+
+.badgesRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background: #f8f8f8;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.value {
+  display: inline-block;
+  margin-left: 12px;
+  background: #6a0bff;
+  color: #fff;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skillBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  border: 1px solid #6a0bff;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.keyword {
+  color: #6a0bff;
+  font-weight: 500;
+  font-size: 16px;
+}

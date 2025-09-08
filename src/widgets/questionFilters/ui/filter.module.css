@@ -1,0 +1,62 @@
+.filters {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.sidebar {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e8e8e8;
+  border-radius: 20px;
+  box-sizing: border-box;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6a0bff;
+}
+
+.tag {
+  display: inline-block;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: auto;
+  max-width: max-content;
+
+  &:hover {
+    background-color: #6a0bff;
+    color: white;
+  }
+}
+
+.active {
+  border-color: #6a0bff;
+}
+
+.showMore {
+  margin-top: 12px;
+  background: none;
+  border: none;
+  color: #6a0bff;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
